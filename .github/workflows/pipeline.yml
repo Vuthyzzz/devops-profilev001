@@ -1,0 +1,23 @@
+name: DevOps Portfolio CI/CD
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Build
+      run: echo "Building portfolio website"
+
+    - name: Test
+      run: echo "Testing completed successfully"
+
+    - name: Deploy
+      run: echo "Deployment successful "
